@@ -1,5 +1,5 @@
 public class Sample {
     public static void main(String[] args) {
-        System.out.println("Welcome to GIT");
+        System.out.println("Changes Made by new branch");
     }
 }
